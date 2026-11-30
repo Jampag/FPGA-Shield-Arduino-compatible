@@ -84,8 +84,8 @@
 #set_property -dict { PACKAGE_PIN A3 IOSTANDARD LVCMOS33 PULLUP true DRIVE 4 } [get_ports { pins[57] }]; #SPARE3/SPARE3_5V, Arduino PIN=D4
 #set_property -dict { PACKAGE_PIN B3 IOSTANDARD LVCMOS33 PULLUP true DRIVE 4 } [get_ports { pins[58] }]; #SPARE4/SPARE4_5V, Arduino PIN=D3
 #set_property -dict { PACKAGE_PIN A2 IOSTANDARD LVCMOS33 PULLUP true DRIVE 4 } [get_ports { pins[59] }]; #SPARE5/SPARE5_5V, Arduino PIN=D2
-#set_property -dict { PACKAGE_PIN B2 IOSTANDARD LVCMOS33 PULLUP true DRIVE 4 } [get_ports { pins[60] }]; #UART_RX/UART_RX_5V, Arduino PIN=D1
-#set_property -dict { PACKAGE_PIN B1 IOSTANDARD LVCMOS33 PULLUP true DRIVE 4 } [get_ports { pins[61] }]; #UART_RX/UART_TX_5V, Arduino PIN=D0
+#set_property -dict { PACKAGE_PIN B2 IOSTANDARD LVCMOS33 PULLUP true DRIVE 4 } [get_ports { pins[60] }]; #UART_TX/UART_TX_5V, Arduino PIN=D1
+#set_property -dict { PACKAGE_PIN B1 IOSTANDARD LVCMOS33 PULLUP true DRIVE 4 } [get_ports { pins[61] }]; #UART_RX/UART_RX_5V, Arduino PIN=D0
 #
 ### Test-Point Bottom
 #set_property -dict { PACKAGE_PIN C4 IOSTANDARD LVCMOS33 PULLUP true DRIVE 4 } [get_ports { pins[62] }]; #TPS1
