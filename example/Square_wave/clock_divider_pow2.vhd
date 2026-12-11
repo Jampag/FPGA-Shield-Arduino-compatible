@@ -6,7 +6,7 @@
 -- Description: Runtime parametric power-of-2 clock divider. Uses a synchronous
 --               counter to generate divided clock frequency 2,4,8,16,32 etc.
 --               The SEL_WIDTH must be ceil(log2(BIT_DEPTH)).
--- Block Diagram: x
+-- Block Diagram:
 --
 -- i_Clk -----+--------------------+--------------------+
 -- i_Reset -+-|------------------+-|------------------+ |
