@@ -21,8 +21,6 @@
 --     G_TRIGGER = false  -> message is transmitted once every second
 --     G_TRIGGER = true   -> message is transmitted on the rising edge of i_DV
 --
--- Block Diagram:         
-
 -- Block Diagram:
 --                ____________________________________________________
 --               |                                                    |
